@@ -11,5 +11,7 @@ Cybersecurity-Home-Lab/
 │   │   ├── 03-ubuntu-netplan-configuration.png
 │   │   ├── 04-kali-network-connectivity-validation.png
 │   │   ├── 05-ubuntu-network-connectivity-validation.png
-│   └── diagrams/
+│   ├── diagrams/
+│   │   ├── network-architecture.drawio
+│   │   └── network-architecture.svg
 ```
