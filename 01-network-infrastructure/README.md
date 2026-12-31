@@ -52,3 +52,29 @@ Just like above in Figure 5, I used the command `ping -c 4 192.168.50.10` to val
 ![Ubuntu network connectivity validation](screenshots/05-ubuntu-network-connectivity-validation.png)
 
 *Figure 6: Successful ICMP communication from Ubuntu Server to Kali Linux machine.*
+
+
+
+## Network Isolation Testing
+
+
+### Pre-isolation Connectivity
+
+
+![Pre-isolation connectivity](screenshots/06-pre-isolation-connectivity.png)
+
+*Figure 7: Baseline internal and external connectivity.*
+
+
+### Kali Network Isolation
+
+![Kali network isolation](screenshots/07-kali-network-isolation.png)
+
+*Figure 8: Kali Linux network isolation validation.*
+
+
+### Ubuntu Network Isolation
+
+![Ubuntu network isolation](screenshots/08-ubuntu-network-isolation.png)
+
+*Figure 9: Ubuntu Server network isolation validation.*
