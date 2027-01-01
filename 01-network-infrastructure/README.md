@@ -58,20 +58,25 @@ Just like above in Figure 5, I used the command `ping -c 4 192.168.50.10` to val
 ## Network Isolation Testing
 
 
-### Pre-isolation Connectivity
+### Objective
 
+Verify that external network communication is prevented by disconnecting external-facing network adapters while connectivity between the two virtual machines is preserved on the internal network.
+
+### Strategy
+
+Baseline connectivity was established using ICMP echo requests and routing table inspection. Both NAT adapters were then disconnected and the same connectivity tests were repeated from each endpoint. 
+
+### Pre-isolation Connectivity
 
 ![Pre-isolation connectivity](screenshots/06-pre-isolation-connectivity.png)
 
 *Figure 7: Baseline internal and external connectivity.*
-
 
 ### Kali Network Isolation
 
 ![Kali network isolation](screenshots/07-kali-network-isolation.png)
 
 *Figure 8: Kali Linux network isolation validation.*
-
 
 ### Ubuntu Network Isolation
 
